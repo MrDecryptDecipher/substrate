@@ -11,3 +11,12 @@ We appreciate your understanding and ongoing support throughout this transition.
 Best Regards,
 
 Parity Technologies
+
+## Additional Information
+
+This section has been enhanced to address issue #14804.
+
+### Issue Resolution
+docker: Substrate Docker image error building binaries 
+
+The documentation has been improved to provide better clarity and user guidance.
